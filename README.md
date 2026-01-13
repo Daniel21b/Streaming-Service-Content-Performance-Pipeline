@@ -2,7 +2,7 @@
 
 A production-grade ETL pipeline that ingests **50K+ daily viewer events** from streaming services, validates and transforms data using Python/Pandas, and loads aggregated metrics into Snowflake for real-time analytics on viewer completion rates, device distribution, and content performance.
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
@@ -40,7 +40,7 @@ The pipeline enables stakeholders to:
 - Generate real-time analytics dashboards
 - Make data-driven decisions on content strategy
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
@@ -137,7 +137,7 @@ The pipeline enables stakeholders to:
 - **Python + Pandas**: Fast in-memory processing, rich ecosystem, easy to test and maintain
 - **Snowflake**: Cost-effective for analytics, auto-scaling, RBAC, audit logs, and time-travel capabilities
 
-## 📊 Data Model
+##  Data Model
 
 ### Input: Raw Event Schema
 
@@ -185,17 +185,17 @@ The pipeline enables stakeholders to:
 - `avg_completion_rate`: FLOAT (0-100%)
 - `device_distribution`: VARIANT (JSON)
 
-## ✨ Features
+## Features
 
 ### Core Functionality
 
-- ✅ **Automated Daily Processing**: Scheduled runs at 2 AM UTC via n8n cron triggers
-- ✅ **Schema Validation**: Pydantic-based validation with detailed error reporting
-- ✅ **Duplicate Detection**: Automatic deduplication by `event_id`
-- ✅ **Data Quality Checks**: Assertions on completion rates, null values, and data ranges
-- ✅ **Atomic Table Swaps**: Zero-downtime updates using Snowflake's SWAP operation
-- ✅ **Error Handling**: 3 retries with exponential backoff, Slack alerts on failure
-- ✅ **Structured Logging**: Comprehensive logging for debugging and monitoring
+-  **Automated Daily Processing**: Scheduled runs at 2 AM UTC via n8n cron triggers
+-  **Schema Validation**: Pydantic-based validation with detailed error reporting
+-  **Duplicate Detection**: Automatic deduplication by `event_id`
+-  **Data Quality Checks**: Assertions on completion rates, null values, and data ranges
+-  **Atomic Table Swaps**: Zero-downtime updates using Snowflake's SWAP operation
+- **Error Handling**: 3 retries with exponential backoff, Slack alerts on failure
+- **Structured Logging**: Comprehensive logging for debugging and monitoring
 
 ### Data Transformation
 
@@ -210,7 +210,7 @@ The pipeline enables stakeholders to:
 - **Audit Trail**: Timestamp tracking for all loaded data
 - **Cost Optimization**: Staging tables truncated after swap to control costs
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 pipeline/
@@ -248,7 +248,7 @@ pipeline/
 └── .env.example                       ← Environment variable template
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -323,7 +323,7 @@ LOG_LEVEL=INFO
 DRY_RUN=false
 ```
 
-## 📚 Documentation
+##  Documentation
 
 This project includes comprehensive documentation:
 
@@ -339,7 +339,7 @@ This project includes comprehensive documentation:
 - **Debugging issues?** → Check `ETL-Pipeline-CLAUDE.md` Section 12 (Known Gotchas)
 - **Setting up environment?** → Follow `ETL-Implementation-Guide.md` Part 2
 
-## 📈 Key Metrics
+##  Key Metrics
 
 ### Processing Metrics
 
@@ -392,7 +392,7 @@ Storage:
 Total estimated: ~$650/month
 ```
 
-## 🔒 Security & Access Control
+##  Security & Access Control
 
 ### Access Control
 
@@ -403,13 +403,13 @@ Total estimated: ~$650/month
 
 ### Data Protection
 
-- ✅ Encryption in transit (TLS 1.2+)
-- ✅ Encryption at rest (Snowflake default)
-- ✅ No sensitive data in logs (stripped before logging)
-- ✅ Audit logging of Snowflake modifications
-- ✅ Role-based access control (RBAC) in Snowflake
+-  Encryption in transit (TLS 1.2+)
+-  Encryption at rest (Snowflake default)
+-  No sensitive data in logs (stripped before logging)
+-  Audit logging of Snowflake modifications
+-  Role-based access control (RBAC) in Snowflake
 
-## 📊 Monitoring & Alerting
+##  Monitoring & Alerting
 
 ### Metrics to Track
 
@@ -437,7 +437,7 @@ Total estimated: ~$650/month
 - **Slack**: Real-time alerts for success/failure
 - **Python Logging**: Structured logs to STDOUT (captured by n8n)
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -464,7 +464,7 @@ Total estimated: ~$650/month
    python python/main.py --dry-run
    ```
 
-## 🚀 Scaling & Future Enhancements
+##  Scaling & Future Enhancements
 
 ### Scaling to 500K+ Events
 
@@ -480,7 +480,7 @@ Total estimated: ~$650/month
 
 **Potential**: Predictive completion rates using historical data and machine learning models
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -495,21 +495,21 @@ Total estimated: ~$650/month
 - **Testing**: pytest, minimum 80% coverage
 - **Documentation**: Docstrings for all functions (Google style)
 
-## 📝 License
+##  License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Authors
+## Authors
 
 - **Daniel Berhane** - Initial work
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Framework inspiration: Dex Horthy's "No Vibes Allowed" - Frequent Intentional Compaction
 - n8n community for workflow automation best practices
 - Snowflake documentation and support
 
-## 📞 Support
+##  Support
 
 For questions or issues:
 1. Check the [Troubleshooting](#troubleshooting) section
