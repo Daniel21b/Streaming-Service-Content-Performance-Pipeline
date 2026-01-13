@@ -20,7 +20,7 @@ A production-grade ETL pipeline that ingests **50K+ daily viewer events** from s
 - [Contributing](#contributing)
 - [License](#license)
 
-## 🎯 Overview
+##  Overview
 
 This ETL pipeline is designed to process large volumes of streaming service viewer events daily, transforming raw event data into actionable business intelligence metrics. The system handles:
 
